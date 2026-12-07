@@ -1,0 +1,25 @@
+# Cloudflare Pages _redirects — mirrors next.config.mjs redirects() (2026-12-07).
+# All 14 rules. The www -> apex rule is FIRST: Cloudflare applies the first
+# matching rule, so a www request must hit the apex rule before any path
+# rule (otherwise the path rule would redirect within www and chain).
+# Format: <source> <destination> <status>. :splat copies the matched path.
+https://www.quranhub.online/* https://quranhub.online/:splat 301
+
+# Legacy /courses/* slugs Google still lists as 404 -> closest live equivalent.
+/courses/noorani-qaida /courses/noorani-qaida-online 301
+/courses/quran-translation-tafseer /guides/quran-classes-with-translation-and-tafseer 301
+/courses/daily-duas-namaz /guides/duas-for-kids-masnoon-duas 301
+/courses/quran-for-kids /courses/online-quran-classes-for-kids 301
+/courses/quran-for-sisters /courses/online-quran-classes-for-sisters 301
+/courses/quran-for-adults /courses/learn-quran-online-for-adults 301
+/courses/ijazah-program /courses/online-ijazah-course 301
+/courses/hifz-memorization /courses/online-hifz-program 301
+/courses/quran-reading-tajweed /courses/online-tajweed-course 301
+/courses/quran-for-new-muslims /guides/quran-classes-for-new-muslims 301
+
+# Algeria guide removed 2026-11-08 -> the exact-phrase kids course page.
+/guides/online-quran-classes-for-kids-in-algeria /courses/online-quran-classes-for-kids 301
+
+# Free One Month Qaida Course removed 2026-11-18 -> the free 3-day trial.
+/free-qaida-course /free-trial 301
+/guides/free-one-month-qaida-course-first-50-seats /free-trial 301

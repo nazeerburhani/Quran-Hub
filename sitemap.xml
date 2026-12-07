@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap>
+    <loc>https://quranhub.online/sitemap/pages.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://quranhub.online/sitemap/qaida.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://quranhub.online/sitemap/guides-city.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://quranhub.online/sitemap/guides-lessons.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://quranhub.online/sitemap/guides-age.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://quranhub.online/sitemap/guides-topic.xml</loc>
+  </sitemap>
+</sitemapindex>

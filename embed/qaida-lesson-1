@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en-US" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Qaida Lesson 1 — Arabic Alphabet | QuranHub</title>
+<meta name="description" content="Free interactive Noorani Qaida Lesson 1 to embed on your website: the 28 Arabic letters and a 5-question quiz. Free forever, no sign-up.">
+<meta name="robots" content="noindex, follow">
+<style>
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#faf6ef;color:#123332;font-family:ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:672px;margin:0 auto;padding:24px 16px}
+.kicker{margin:0;text-align:center;font-size:12px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:#1c4b46}
+h1{margin:8px 0 0;text-align:center;font-family:Georgia,'Times New Roman',serif;font-size:28px;line-height:1.2;font-weight:600}
+.intro{max-width:560px;margin:12px auto 0;text-align:center;font-size:15px;line-height:1.6;color:#4e6b66}
+h2{margin:28px 0 0;font-family:Georgia,'Times New Roman',serif;font-size:20px;font-weight:600}
+.hint{margin:8px 0 0;font-size:15px;line-height:1.6;color:#4e6b66}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:20px}
+@media(min-width:560px){.grid{grid-template-columns:repeat(7,1fr)}}
+.cell{min-height:64px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:8px 4px;border:1px solid #e9dfc9;border-radius:16px;background:rgba(255,255,255,.7);cursor:pointer;font:inherit;transition:all .15s}
+.cell:hover{transform:translateY(-2px);border-color:rgba(217,164,65,.5)}
+.cell[aria-pressed='true']{border-color:#d9a441;background:rgba(217,164,65,.15);box-shadow:0 0 24px rgba(217,164,65,.35)}
+.cell .ar{font-family:Amiri,'Traditional Arabic','Scheherazade New',serif;font-size:30px;line-height:1}
+.cell .tr{margin-top:4px;font-size:12px;font-weight:600;color:#4e6b66}
+.detail{margin-top:16px;padding:20px;text-align:center;border:1px solid rgba(217,164,65,.3);border-radius:16px;background:rgba(217,164,65,.1)}
+.detail .ar{font-family:Amiri,'Traditional Arabic','Scheherazade New',serif;font-size:48px;line-height:1.2}
+.detail .nm{margin-top:8px;font-size:18px;font-weight:700}
+.detail .sh{margin-top:4px;font-size:15px;line-height:1.6;color:#4e6b66}
+.quiz{margin-top:20px;padding:24px;border:1px solid rgba(217,164,65,.3);border-radius:24px;background:rgba(255,255,255,.7)}
+.quiz .kick{margin:0;font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#1c4b46}
+.quiz h3{margin:8px 0 0;font-family:Georgia,'Times New Roman',serif;font-size:20px;font-weight:600}
+.quiz .rule{margin:8px 0 0;font-size:15px;line-height:1.6;color:#4e6b66}
+.quiz .q{margin:20px 0 0;font-size:18px;font-weight:600;line-height:1.5}
+.quiz .q .ar,.opt .ar,.key .ar{font-family:Amiri,'Traditional Arabic','Scheherazade New',serif}
+.opt{display:block;width:100%;min-height:44px;margin-top:12px;padding:12px 16px;text-align:left;font:inherit;font-size:15px;font-weight:600;color:#123332;border:1px solid #e9dfc9;border-radius:16px;background:#fff;cursor:pointer}
+.opt:hover:not(:disabled){border-color:rgba(217,164,65,.6)}
+.opt:disabled{cursor:default}
+.opt.correct{border-color:#047857;background:#ecfdf5;color:#064e3b}
+.opt.wrong{border-color:#dc2626;background:#fef2f2;color:#7f1d1d}
+.opt.dim{opacity:.6}
+.why{margin-top:16px;padding:16px;border-radius:16px;background:rgba(245,239,227,.8);font-size:15px;line-height:1.6}
+.btn{display:inline-flex;min-height:44px;align-items:center;justify-content:center;margin-top:16px;padding:10px 24px;border:0;border-radius:999px;background:#1c4b46;color:#fff;font:inherit;font-size:14px;font-weight:700;cursor:pointer}
+.btn:hover{background:#164449}
+.score{text-align:center}
+.score .big{margin:12px 0 0;font-family:Georgia,'Times New Roman',serif;font-size:24px;font-weight:600}
+details.key{margin-top:24px;padding:16px;border:1px solid rgba(233,223,201,.7);border-radius:16px}
+details.key summary{cursor:pointer;font-size:14px;font-weight:700}
+details.key ol{margin:12px 0 0;padding-left:20px;font-size:15px;line-height:1.6;color:#4e6b66}
+details.key li{margin-top:12px}
+.credit{margin-top:24px;padding:16px 20px;text-align:center;border:1px solid rgba(217,164,65,.3);border-radius:16px;background:rgba(217,164,65,.1)}
+.credit p{margin:0;font-size:15px;line-height:1.6}
+.credit a{font-weight:700;color:#1c4b46}
+.credit .small{margin-top:4px;font-size:14px;color:#4e6b66}
+</style>
+</head>
+<body>
+<main class="wrap">
+<p class="kicker">QuranHub · Free Qaida Lesson 1</p>
+<h1>The Arabic Alphabet — 28 Letters</h1>
+<p class="intro">Tap a letter to see its name and sound, then test yourself with the quiz below. Part of the free interactive Noorani Qaida course.</p>
+<h2>The 28 letters</h2>
+<p class="hint">Tap any letter below to see its name, its sound, and a plain-English hint for how to say it. Say each one aloud as you go.</p>
+<div class="grid" id="letter-grid" role="list"><button type="button" class="cell" data-i="0" aria-pressed="true" aria-label="Alif, Alif"><span class="ar" lang="ar" dir="rtl">ا</span><span class="tr">Alif</span></button><button type="button" class="cell" data-i="1" aria-pressed="false" aria-label="Baa, b"><span class="ar" lang="ar" dir="rtl">ب</span><span class="tr">b</span></button><button type="button" class="cell" data-i="2" aria-pressed="false" aria-label="Taa, t"><span class="ar" lang="ar" dir="rtl">ت</span><span class="tr">t</span></button><button type="button" class="cell" data-i="3" aria-pressed="false" aria-label="Thaa, th"><span class="ar" lang="ar" dir="rtl">ث</span><span class="tr">th</span></button><button type="button" class="cell" data-i="4" aria-pressed="false" aria-label="Jeem, j"><span class="ar" lang="ar" dir="rtl">ج</span><span class="tr">j</span></button><button type="button" class="cell" data-i="5" aria-pressed="false" aria-label="Haa, h"><span class="ar" lang="ar" dir="rtl">ح</span><span class="tr">h</span></button><button type="button" class="cell" data-i="6" aria-pressed="false" aria-label="Khaa, kh"><span class="ar" lang="ar" dir="rtl">خ</span><span class="tr">kh</span></button><button type="button" class="cell" data-i="7" aria-pressed="false" aria-label="Daal, d"><span class="ar" lang="ar" dir="rtl">د</span><span class="tr">d</span></button><button type="button" class="cell" data-i="8" aria-pressed="false" aria-label="Dhaal, dh"><span class="ar" lang="ar" dir="rtl">ذ</span><span class="tr">dh</span></button><button type="button" class="cell" data-i="9" aria-pressed="false" aria-label="Raa, r"><span class="ar" lang="ar" dir="rtl">ر</span><span class="tr">r</span></button><button type="button" class="cell" data-i="10" aria-pressed="false" aria-label="Zaay, z"><span class="ar" lang="ar" dir="rtl">ز</span><span class="tr">z</span></button><button type="button" class="cell" data-i="11" aria-pressed="false" aria-label="Seen, s"><span class="ar" lang="ar" dir="rtl">س</span><span class="tr">s</span></button><button type="button" class="cell" data-i="12" aria-pressed="false" aria-label="Sheen, sh"><span class="ar" lang="ar" dir="rtl">ش</span><span class="tr">sh</span></button><button type="button" class="cell" data-i="13" aria-pressed="false" aria-label="Saad, s"><span class="ar" lang="ar" dir="rtl">ص</span><span class="tr">s</span></button><button type="button" class="cell" data-i="14" aria-pressed="false" aria-label="Daad, d"><span class="ar" lang="ar" dir="rtl">ض</span><span class="tr">d</span></button><button type="button" class="cell" data-i="15" aria-pressed="false" aria-label="Taa, t"><span class="ar" lang="ar" dir="rtl">ط</span><span class="tr">t</span></button><button type="button" class="cell" data-i="16" aria-pressed="false" aria-label="Zaa, z"><span class="ar" lang="ar" dir="rtl">ظ</span><span class="tr">z</span></button><button type="button" class="cell" data-i="17" aria-pressed="false" aria-label="Ayn, a"><span class="ar" lang="ar" dir="rtl">ع</span><span class="tr">a</span></button><button type="button" class="cell" data-i="18" aria-pressed="false" aria-label="Ghayn, gh"><span class="ar" lang="ar" dir="rtl">غ</span><span class="tr">gh</span></button><button type="button" class="cell" data-i="19" aria-pressed="false" aria-label="Faa, f"><span class="ar" lang="ar" dir="rtl">ف</span><span class="tr">f</span></button><button type="button" class="cell" data-i="20" aria-pressed="false" aria-label="Qaaf, q"><span class="ar" lang="ar" dir="rtl">ق</span><span class="tr">q</span></button><button type="button" class="cell" data-i="21" aria-pressed="false" aria-label="Kaaf, k"><span class="ar" lang="ar" dir="rtl">ك</span><span class="tr">k</span></button><button type="button" class="cell" data-i="22" aria-pressed="false" aria-label="Laam, l"><span class="ar" lang="ar" dir="rtl">ل</span><span class="tr">l</span></button><button type="button" class="cell" data-i="23" aria-pressed="false" aria-label="Meem, m"><span class="ar" lang="ar" dir="rtl">م</span><span class="tr">m</span></button><button type="button" class="cell" data-i="24" aria-pressed="false" aria-label="Noon, n"><span class="ar" lang="ar" dir="rtl">ن</span><span class="tr">n</span></button><button type="button" class="cell" data-i="25" aria-pressed="false" aria-label="Waw, w"><span class="ar" lang="ar" dir="rtl">و</span><span class="tr">w</span></button><button type="button" class="cell" data-i="26" aria-pressed="false" aria-label="Haa, h"><span class="ar" lang="ar" dir="rtl">ه</span><span class="tr">h</span></button><button type="button" class="cell" data-i="27" aria-pressed="false" aria-label="Yaa, y"><span class="ar" lang="ar" dir="rtl">ي</span><span class="tr">y</span></button></div><div class="detail" id="letter-detail" aria-live="polite"><p class="ar" lang="ar" dir="rtl">ا</p><p class="nm">Alif — Alif</p><p class="sh">A tall straight line; on its own it carries no sound until a vowel mark is added.</p></div>
+<section class="quiz" aria-label="Quiz">
+<p class="kick">Quiz · Lesson 1</p>
+<h3>Test yourself</h3>
+<p class="rule">5 questions. 3 stars for 5 out of 5, 2 stars for 4 or more, 1 star otherwise. You can retry as many times as you like — the questions and answers shuffle each time.</p>
+<div id="quiz-box"><p class="hint">Loading the quiz… if it does not appear, the answer key below has every question and answer.</p></div>
+<details class="key"><summary>Answer key — all 5 questions with answers</summary><ol><li><strong>Which letter is this: ب?</strong> — <strong>Baa</strong>. Baa has one dot below the shape.</li><li><strong>Which letter has two dots below it?</strong> — <strong>ي</strong>. Yaa is the letter with two dots below.</li><li><strong>Which letter sounds like the 'b' in 'book'?</strong> — <strong>ب</strong>. Baa sounds like 'b'.</li><li><strong>Which letter comes first in the Arabic alphabet?</strong> — <strong>Alif</strong>. Alif is the first letter of the alphabet.</li><li><strong>How many letters are in the Arabic alphabet?</strong> — <strong>28</strong>. There are 28 letters in the Arabic alphabet.</li></ol></details>
+</section>
+<footer class="credit">
+<p><a href="https://quranhub.online/qaida/lesson-1" target="_top">Free Qaida Lessons by QuranHub</a> — <a href="https://quranhub.online/qaida" target="_top">all 77 free lessons</a></p>
+<p class="small">Live one-to-one Quran classes for kids &amp; adults, taught by qualified tutors. Free 3-day trial — 3 free classes, no card.</p>
+</footer>
+</main>
+<script>
+var DATA = {"letters":[{"arabic":"ا","name":"Alif","transliteration":"Alif","soundHint":"A tall straight line; on its own it carries no sound until a vowel mark is added."},{"arabic":"ب","name":"Baa","transliteration":"b","soundHint":"Like the 'b' in 'book', from the lips."},{"arabic":"ت","name":"Taa","transliteration":"t","soundHint":"Like the 't' in 'tea', tip of the tongue."},{"arabic":"ث","name":"Thaa","transliteration":"th","soundHint":"Like the 'th' in 'think', tip of the tongue."},{"arabic":"ج","name":"Jeem","transliteration":"j","soundHint":"Like the 'j' in 'jam'."},{"arabic":"ح","name":"Haa","transliteration":"h","soundHint":"A deep breathy 'h' from the middle of the throat."},{"arabic":"خ","name":"Khaa","transliteration":"kh","soundHint":"A rough 'kh', like clearing the throat, from the top of the throat."},{"arabic":"د","name":"Daal","transliteration":"d","soundHint":"Like the 'd' in 'door', tip of the tongue."},{"arabic":"ذ","name":"Dhaal","transliteration":"dh","soundHint":"Like the 'th' in 'this', tip of the tongue."},{"arabic":"ر","name":"Raa","transliteration":"r","soundHint":"A rolled 'r', tip of the tongue."},{"arabic":"ز","name":"Zaay","transliteration":"z","soundHint":"Like the 'z' in 'zoo'."},{"arabic":"س","name":"Seen","transliteration":"s","soundHint":"Like the 's' in 'sun'."},{"arabic":"ش","name":"Sheen","transliteration":"sh","soundHint":"Like the 'sh' in 'ship'."},{"arabic":"ص","name":"Saad","transliteration":"s","soundHint":"A heavy, full 's', made with the tongue raised."},{"arabic":"ض","name":"Daad","transliteration":"d","soundHint":"A heavy, full 'd', made from the side of the tongue."},{"arabic":"ط","name":"Taa","transliteration":"t","soundHint":"A heavy, full 't', made with the tongue raised."},{"arabic":"ظ","name":"Zaa","transliteration":"z","soundHint":"A heavy 'z', like the 'th' in 'this' but fuller."},{"arabic":"ع","name":"Ayn","transliteration":"a","soundHint":"A deep sound from the middle of the throat, with no English equal."},{"arabic":"غ","name":"Ghayn","transliteration":"gh","soundHint":"A gargling 'gh' from the top of the throat."},{"arabic":"ف","name":"Faa","transliteration":"f","soundHint":"Like the 'f' in 'fish', lower lip touching the upper teeth."},{"arabic":"ق","name":"Qaaf","transliteration":"q","soundHint":"A deep 'q' from the back of the tongue."},{"arabic":"ك","name":"Kaaf","transliteration":"k","soundHint":"Like the 'k' in 'kite', from the back of the tongue."},{"arabic":"ل","name":"Laam","transliteration":"l","soundHint":"Like the 'l' in 'lamp', tip of the tongue."},{"arabic":"م","name":"Meem","transliteration":"m","soundHint":"Like the 'm' in 'moon', from the lips."},{"arabic":"ن","name":"Noon","transliteration":"n","soundHint":"Like the 'n' in 'noon', tip of the tongue."},{"arabic":"و","name":"Waw","transliteration":"w","soundHint":"Like the 'w' in 'well', from the lips."},{"arabic":"ه","name":"Haa","transliteration":"h","soundHint":"A soft 'h' from the throat, like a gentle breath."},{"arabic":"ي","name":"Yaa","transliteration":"y","soundHint":"Like the 'y' in 'yes'."}],"quiz":[{"question":"Which letter is this: ب?","options":["Baa","Taa","Thaa","Noon"],"answerIndex":0,"why":"Baa has one dot below the shape."},{"question":"Which letter has two dots below it?","options":["ت","ي","ب","ث"],"answerIndex":1,"why":"Yaa is the letter with two dots below."},{"question":"Which letter sounds like the 'b' in 'book'?","options":["ت","ب","م","ن"],"answerIndex":1,"why":"Baa sounds like 'b'."},{"question":"Which letter comes first in the Arabic alphabet?","options":["Baa","Alif","Taa","Yaa"],"answerIndex":1,"why":"Alif is the first letter of the alphabet."},{"question":"How many letters are in the Arabic alphabet?","options":["26","28","29","30"],"answerIndex":1,"why":"There are 28 letters in the Arabic alphabet."}]};
+var letters = DATA.letters;
+var quiz = DATA.quiz;
+function escHtml(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+function arSpan(s){return '<span class="ar" lang="ar" dir="rtl">'+escHtml(s)+'</span>';}
+function hasArabic(s){return /[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]/.test(s);}
+function withAr(s){var parts=s.split(/([\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]+)/g);var out='';for(var i=0;i<parts.length;i++){if(parts[i]&&hasArabic(parts[i])){out+=arSpan(parts[i]);}else{out+=escHtml(parts[i]);}}return out;}
+var grid=document.getElementById('letter-grid');
+var detail=document.getElementById('letter-detail');
+function selectLetter(i){var l=letters[i];var btns=grid.querySelectorAll('.cell');for(var b=0;b<btns.length;b++){btns[b].setAttribute('aria-pressed',b===i?'true':'false');}detail.innerHTML='<p class="ar" lang="ar" dir="rtl">'+escHtml(l.arabic)+'</p><p class="nm">'+escHtml(l.name)+' — '+escHtml(l.transliteration)+'</p><p class="sh">'+escHtml(l.soundHint)+'</p>';}
+grid.addEventListener('click',function(e){var t=e.target;while(t&&t!==grid&&!t.classList.contains('cell')){t=t.parentNode;}if(t&&t.classList.contains('cell')){selectLetter(parseInt(t.getAttribute('data-i'),10));}});
+function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+var box=document.getElementById('quiz-box');
+var order=shuffle(quiz.map(function(_,i){return i;}));
+var qi=0,score=0,selected=null,finished=false;
+function renderQuestion(){var q=quiz[order[qi]];var optOrder=shuffle(q.options.map(function(_,i){return i;}));selected=null;var h='<p class="q">Question '+(qi+1)+' of '+quiz.length+' · Score '+score+'</p><p class="q">'+withAr(q.question)+'</p>';for(var k=0;k<optOrder.length;k++){var oi=optOrder[k];h+='<button type="button" class="opt" data-oi="'+oi+'">'+withAr(q.options[oi])+'</button>';}h+='<div id="why-box"></div>';box.innerHTML=h;var btns=box.querySelectorAll('.opt');for(var b=0;b<btns.length;b++){btns[b].addEventListener('click',function(){choose(parseInt(this.getAttribute('data-oi'),10));});}}
+function choose(oi){if(selected!==null)return;selected=oi;var q=quiz[order[qi]];var correct=oi===q.answerIndex;if(correct)score++;var btns=box.querySelectorAll('.opt');for(var b=0;b<btns.length;b++){var v=parseInt(btns[b].getAttribute('data-oi'),10);btns[b].disabled=true;if(v===q.answerIndex){btns[b].classList.add('correct');btns[b].innerHTML='✓ Correct — '+btns[b].innerHTML;}else if(v===oi){btns[b].classList.add('wrong');btns[b].innerHTML='✗ Not quite — '+btns[b].innerHTML;}else{btns[b].classList.add('dim');}}var last=qi+1>=quiz.length;document.getElementById('why-box').innerHTML='<div class="why"><p><strong>Answer:</strong> '+withAr(q.options[q.answerIndex])+'</p><p>'+withAr(q.why)+'</p><button type="button" class="btn" id="next-btn">'+(last?'See your score':'Next question')+'</button></div>';document.getElementById('next-btn').addEventListener('click',function(){if(last){finished=true;renderScore();}else{qi++;renderQuestion();}});}
+function renderScore(){var stars=score===quiz.length?3:(score>=4?2:1);var s='';for(var i=1;i<=3;i++){s+=i<=stars?'★':'☆';}box.innerHTML='<div class="score"><p style="font-size:32px;margin:8px 0 0">'+s+'</p><p class="big">You scored '+score+' out of '+quiz.length+'</p><p class="hint">'+(score===quiz.length?'Excellent — you know this lesson. Move on to the next one when you are ready.':'Good effort — practise again, then retry. Re-read the lesson if a question caught you out.')+'</p><button type="button" class="btn" id="retry-btn">↻ Retry the quiz</button></div>';document.getElementById('retry-btn').addEventListener('click',function(){order=shuffle(quiz.map(function(_,i){return i;}));qi=0;score=0;finished=false;renderQuestion();});}
+renderQuestion();
+</script>
+</body>
+</html>
