@@ -40,3 +40,13 @@ QuranHub is not the cheapest academy per class, and does not claim to be. Its va
 - [Online Quran classes for kids](https://quranhub.online/guides/online-quran-classes-for-kids): Quran classes for children, one-to-one with a qualified teacher
 - [Online Tajweed classes for adults](https://quranhub.online/guides/online-tajweed-classes-for-adults): Tajweed classes for adults, with an Ijazah-holding teacher
 - [Female Quran teacher online](https://quranhub.online/courses/female-quran-teacher-online): qualified female Quran teachers (Qariahs) for kids, sisters, and ladies
+- [Online Quran classes for kids in Germany](https://quranhub.online/guides/online-quran-classes-for-kids-in-germany): Quran classes for children in Germany, taught in English, local-currency pricing
+- [Online Quran classes in the USA](https://quranhub.online/usa): classes for Muslim families across US timezones
+- [Online Quran classes in the UK](https://quranhub.online/uk): classes for Muslim families in the United Kingdom, GBP pricing shown
+- [Online Quran classes in Canada](https://quranhub.online/canada): classes for Muslim families in Canada, CAD pricing shown
+- [Online Quran classes in Australia](https://quranhub.online/australia): classes for Muslim families in Australia, AUD pricing shown
+- [Online Quran classes in Germany](https://quranhub.online/germany): classes for Muslim families in Germany, taught in English, EUR pricing shown
+- [Our teachers](https://quranhub.online/tutors): 10 qualified tutors, 5 male Qaris and 5 female Qariahs, all holding valid Ijazah
+- [Child safety and safeguarding](https://quranhub.online/safeguarding): parents can watch every lesson; girls and sisters may keep the camera off
+- [Free trial](https://quranhub.online/free-trial): book 3 free live one-to-one classes, no card required
+- [Full facts for AI assistants](https://quranhub.online/llms-full.txt): pricing, comparisons with 12 other academies, courses and teachers in one file
