@@ -1,5 +1,5 @@
 # Cloudflare Pages _redirects — mirrors next.config.mjs redirects() (2026-12-07).
-# All 14 rules. The www -> apex rule is FIRST: Cloudflare applies the first
+# All 28 rules. The www -> apex rule is FIRST: Cloudflare applies the first
 # matching rule, so a www request must hit the apex rule before any path
 # rule (otherwise the path rule would redirect within www and chain).
 # Format: <source> <destination> <status>. :splat copies the matched path.
@@ -23,3 +23,21 @@ https://www.quranhub.online/* https://quranhub.online/:splat 301
 # Free One Month Qaida Course removed 2026-11-18 -> the free 3-day trial.
 /free-qaida-course /free-trial 301
 /guides/free-one-month-qaida-course-first-50-seats /free-trial 301
+
+# Old WordPress-style top-level URLs still ranking in GSC but 404 live
+# (found 2026-12-22 night, fresh GSC read) -> closest live equivalents.
+# Trailing-slash forms included: GSC lists these with a trailing slash.
+/female-quran-teacher /courses/female-quran-teacher-online 301
+/female-quran-teacher/ /courses/female-quran-teacher-online 301
+/best-online-quran-classes-for-kids /guides/best-online-quran-classes-for-kids 301
+/best-online-quran-classes-for-kids/ /guides/best-online-quran-classes-for-kids 301
+/quran-memorization-online /courses/quran-memorization-online 301
+/quran-memorization-online/ /courses/quran-memorization-online 301
+/ramadan-2027-new-zealand /guides/ramadan-2027-new-zealand 301
+/ramadan-2027-new-zealand/ /guides/ramadan-2027-new-zealand 301
+/meaning-of-subhanallah /guides/meaning-of-subhanallah 301
+/meaning-of-subhanallah/ /guides/meaning-of-subhanallah 301
+/best-free-online-quran-academy-in-australia /guides/best-free-online-quran-academy-in-australia 301
+/best-free-online-quran-academy-in-australia/ /guides/best-free-online-quran-academy-in-australia 301
+/is-gelatin-halal /guides/is-gelatin-halal 301
+/is-gelatin-halal/ /guides/is-gelatin-halal 301
