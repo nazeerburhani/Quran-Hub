@@ -1,5 +1,5 @@
-3:I[2972,["2972","static/chunks/2972-b95e2021f6d40595.js","9077","static/chunks/9077-fd8b82da0b3fdcdb.js","7301","static/chunks/app/about/page-97de27e0298d7f50.js"],""]
-4:I[8873,["2972","static/chunks/2972-b95e2021f6d40595.js","9077","static/chunks/9077-fd8b82da0b3fdcdb.js","7301","static/chunks/app/about/page-97de27e0298d7f50.js"],"default"]
+3:I[2972,["2972","static/chunks/2972-b95e2021f6d40595.js","9077","static/chunks/9077-fd8b82da0b3fdcdb.js","7301","static/chunks/app/about/page-9ff407d951aed9da.js"],""]
+4:I[8873,["2972","static/chunks/2972-b95e2021f6d40595.js","9077","static/chunks/9077-fd8b82da0b3fdcdb.js","7301","static/chunks/app/about/page-9ff407d951aed9da.js"],"default"]
 5:I[4707,[],""]
 6:I[6423,[],""]
 7:I[5922,["2972","static/chunks/2972-b95e2021f6d40595.js","5878","static/chunks/5878-5e4132f8b9f79f5a.js","1900","static/chunks/1900-53c84dba218aad77.js","9077","static/chunks/9077-fd8b82da0b3fdcdb.js","3185","static/chunks/app/layout-f5403b767ae42c6b.js"],"ThemeProvider"]
