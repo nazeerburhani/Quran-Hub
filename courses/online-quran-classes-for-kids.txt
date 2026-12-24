@@ -1,7 +1,7 @@
-3:I[2972,["2972","static/chunks/2972-b95e2021f6d40595.js","5878","static/chunks/5878-5e4132f8b9f79f5a.js","9077","static/chunks/9077-fd8b82da0b3fdcdb.js","8897","static/chunks/8897-d20b7aea70b525e6.js","908","static/chunks/app/courses/%5Bslug%5D/page-d89bb21e467b3a4a.js"],""]
+3:I[2972,["2972","static/chunks/2972-b95e2021f6d40595.js","5878","static/chunks/5878-5e4132f8b9f79f5a.js","9077","static/chunks/9077-fd8b82da0b3fdcdb.js","8897","static/chunks/8897-d20b7aea70b525e6.js","908","static/chunks/app/courses/%5Bslug%5D/page-dc8d04f65bb5550d.js"],""]
 4:"$Sreact.fragment"
-5:I[8873,["2972","static/chunks/2972-b95e2021f6d40595.js","5878","static/chunks/5878-5e4132f8b9f79f5a.js","9077","static/chunks/9077-fd8b82da0b3fdcdb.js","8897","static/chunks/8897-d20b7aea70b525e6.js","908","static/chunks/app/courses/%5Bslug%5D/page-d89bb21e467b3a4a.js"],"default"]
-7:I[5878,["2972","static/chunks/2972-b95e2021f6d40595.js","5878","static/chunks/5878-5e4132f8b9f79f5a.js","9077","static/chunks/9077-fd8b82da0b3fdcdb.js","8897","static/chunks/8897-d20b7aea70b525e6.js","908","static/chunks/app/courses/%5Bslug%5D/page-d89bb21e467b3a4a.js"],"Image"]
+5:I[8873,["2972","static/chunks/2972-b95e2021f6d40595.js","5878","static/chunks/5878-5e4132f8b9f79f5a.js","9077","static/chunks/9077-fd8b82da0b3fdcdb.js","8897","static/chunks/8897-d20b7aea70b525e6.js","908","static/chunks/app/courses/%5Bslug%5D/page-dc8d04f65bb5550d.js"],"default"]
+7:I[5878,["2972","static/chunks/2972-b95e2021f6d40595.js","5878","static/chunks/5878-5e4132f8b9f79f5a.js","9077","static/chunks/9077-fd8b82da0b3fdcdb.js","8897","static/chunks/8897-d20b7aea70b525e6.js","908","static/chunks/app/courses/%5Bslug%5D/page-dc8d04f65bb5550d.js"],"Image"]
 8:I[4707,[],""]
 a:I[6423,[],""]
 b:I[5922,["2972","static/chunks/2972-b95e2021f6d40595.js","5878","static/chunks/5878-5e4132f8b9f79f5a.js","1900","static/chunks/1900-53c84dba218aad77.js","9077","static/chunks/9077-fd8b82da0b3fdcdb.js","3185","static/chunks/app/layout-79d935666beab5f3.js"],"ThemeProvider"]
