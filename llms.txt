@@ -44,24 +44,32 @@ QuranHub is not the cheapest academy per class, and does not claim to be. Its va
 - [Online Quran classes for kids](https://quranhub.online/courses/online-quran-classes-for-kids): Quran classes for children, one-to-one with a qualified teacher
 - [Online Tajweed classes for adults](https://quranhub.online/guides/online-tajweed-classes-for-adults): Tajweed classes for adults, with an Ijazah-holding teacher
 - [Female Quran teacher online](https://quranhub.online/courses/female-quran-teacher-online): qualified female Quran teachers (Qariahs) for kids, sisters, and ladies
-- [Online Quran classes for kids in Germany](https://quranhub.online/guides/online-quran-classes-for-kids-in-germany): Quran classes for children in Germany, taught in English, local-currency pricing
+- [Online Quran classes for kids in Germany](https://quranhub.online/guides/online-quran-classes-for-kids-in-germany): Quran classes for children in Germany, taught in English, charged in USD from $35/month, approximate EUR shown
 - [Online Quran classes in the USA](https://quranhub.online/usa): classes for Muslim families across US timezones
-- [Online Quran classes in the UK](https://quranhub.online/uk): classes for Muslim families in the United Kingdom, GBP pricing shown
-- [Online Quran classes in Canada](https://quranhub.online/canada): classes for Muslim families in Canada, CAD pricing shown
-- [Online Quran classes in Australia](https://quranhub.online/australia): classes for Muslim families in Australia, AUD pricing shown
-- [Online Quran classes in Germany](https://quranhub.online/germany): classes for Muslim families in Germany, taught in English, EUR pricing shown
+- [Online Quran classes in the UK](https://quranhub.online/uk): classes for Muslim families in the United Kingdom, charged in USD from $35/month, approximate GBP shown
+- [Online Quran classes in Canada](https://quranhub.online/canada): classes for Muslim families in Canada, charged in USD from $35/month, approximate CAD shown
+- [Online Quran classes in Australia](https://quranhub.online/australia): classes for Muslim families in Australia, charged in USD from $35/month, approximate AUD shown
+- [Online Quran classes in Germany](https://quranhub.online/germany): classes for Muslim families in Germany, taught in English, charged in USD from $35/month, approximate EUR shown
 - [Online Hifz program](https://quranhub.online/courses/online-hifz-program): one-to-one Quran memorisation with revision and monthly progress reports, 3 free classes
+- [Noorani Qaida online](https://quranhub.online/courses/noorani-qaida-online): Arabic letters and reading from zero for kids and adults, one-to-one, 3 free classes, from $35/month
+- [Online Tajweed course](https://quranhub.online/courses/online-tajweed-course): correct recitation with an Ijazah-holding teacher, completion certificate, 3 free classes, from $35/month
+- [Online Quran classes for sisters](https://quranhub.online/courses/online-quran-classes-for-sisters): one-to-one classes with a qualified female teacher (Qariah), camera-off allowed, 3 free classes, from $35/month
+- [Online Quran classes for teens](https://quranhub.online/courses/online-quran-classes-for-teens): reading, Tajweed and Hifz for ages 13-18, male or female teacher, 3 free classes, from $35/month
+- [Online Quran classes for beginners](https://quranhub.online/courses/online-quran-classes-for-beginners): start from zero with Qaida and reading, taught in English, 3 free classes, from $35/month
+- [Online Quran classes for new Muslims](https://quranhub.online/courses/online-quran-classes-for-new-muslims): patient one-to-one classes for converts, taught in English, 3 free classes, from $35/month
+- [Online Ijazah course](https://quranhub.online/courses/online-ijazah-course): Ijazah track after Tajweed with an Ijazah-holding teacher, 3 free classes, from $35/month
+- [Quran memorization online](https://quranhub.online/courses/quran-memorization-online): become Hafiz or Hafiza with the Sabaq, Sabqi and Manzil revision system, 3 free classes, from $35/month
 - [Learn Quran online for adults](https://quranhub.online/courses/learn-quran-online-for-adults): one-to-one classes for adult beginners and returners, taught in English, 3 free classes
 - [Learn Quran online — the full path](https://quranhub.online/learn-quran): Noorani Qaida to Nazra, Tajweed, Hifz and Ijazah, one-to-one with a qualified teacher
-- [Online Quran classes in Italy](https://quranhub.online/italy): classes for Muslim families in Italy, taught in English, EUR pricing shown
-- [Online Quran classes in Switzerland](https://quranhub.online/switzerland): classes for Muslim families in Switzerland, taught in English, CHF pricing shown
-- [Online Quran classes in France](https://quranhub.online/france): classes for Muslim families in France, taught in English, EUR pricing shown
-- [Online Quran classes in Belgium](https://quranhub.online/belgium): classes for Muslim families in Belgium, taught in English, EUR pricing shown
-- [Online Quran classes in New Zealand](https://quranhub.online/new-zealand): classes for Muslim families in New Zealand, NZD pricing shown
-- [Online Quran classes in the UAE](https://quranhub.online/uae): classes for Muslim families in the UAE, AED pricing shown
-- [Online Quran classes in Kuwait](https://quranhub.online/kuwait): classes for Muslim families in Kuwait, KWD pricing shown
-- [Online Quran classes in Oman](https://quranhub.online/oman): classes for Muslim families in Oman, OMR pricing shown
-- [Online Quran classes in Saudi Arabia](https://quranhub.online/saudi-arabia): classes for Muslim families in Saudi Arabia, SAR pricing shown
+- [Online Quran classes in Italy](https://quranhub.online/italy): classes for Muslim families in Italy, taught in English, charged in USD from $35/month, approximate EUR shown
+- [Online Quran classes in Switzerland](https://quranhub.online/switzerland): classes for Muslim families in Switzerland, taught in English, charged in USD from $35/month, approximate CHF shown
+- [Online Quran classes in France](https://quranhub.online/france): classes for Muslim families in France, taught in English, charged in USD from $35/month, approximate EUR shown
+- [Online Quran classes in Belgium](https://quranhub.online/belgium): classes for Muslim families in Belgium, taught in English, charged in USD from $35/month, approximate EUR shown
+- [Online Quran classes in New Zealand](https://quranhub.online/new-zealand): classes for Muslim families in New Zealand, charged in USD from $35/month, approximate NZD shown
+- [Online Quran classes in the UAE](https://quranhub.online/uae): classes for Muslim families in the UAE, charged in USD from $35/month, approximate AED shown
+- [Online Quran classes in Kuwait](https://quranhub.online/kuwait): classes for Muslim families in Kuwait, charged in USD from $35/month, approximate KWD shown
+- [Online Quran classes in Oman](https://quranhub.online/oman): classes for Muslim families in Oman, charged in USD from $35/month, approximate OMR shown
+- [Online Quran classes in Saudi Arabia](https://quranhub.online/saudi-arabia): classes for Muslim families in Saudi Arabia, charged in USD from $35/month, approximate SAR shown
 - [Our teachers](https://quranhub.online/tutors): 10 qualified tutors, 5 male Qaris and 5 female Qariahs, all holding valid Ijazah
 - [Child safety and safeguarding](https://quranhub.online/safeguarding): parents can watch every lesson; girls and sisters may keep the camera off
 - [Free trial](https://quranhub.online/free-trial): book 3 free live one-to-one classes, no card required
