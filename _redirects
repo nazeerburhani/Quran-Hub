@@ -41,3 +41,18 @@ https://www.quranhub.online/* https://quranhub.online/:splat 301
 /best-free-online-quran-academy-in-australia/ /guides/best-free-online-quran-academy-in-australia 301
 /is-gelatin-halal /guides/is-gelatin-halal 301
 /is-gelatin-halal/ /guides/is-gelatin-halal 301
+
+# Second wave of old WordPress URLs still earning GSC clicks/impressions
+# but 404 live (fresh GSC 25 Dec 2026, data to 23 Dec) -> live equivalents.
+/online-quran-classes /courses 301
+/online-quran-classes/ /courses 301
+/online-quran-classes-for-kids /courses/online-quran-classes-for-kids 301
+/online-quran-classes-for-kids/ /courses/online-quran-classes-for-kids 301
+/online-quran-academy / 301
+/online-quran-academy/ / 301
+/about-us /about 301
+/about-us/ /about 301
+/pricing /fees 301
+/pricing/ /fees 301
+/contact-us /contact 301
+/contact-us/ /contact 301
