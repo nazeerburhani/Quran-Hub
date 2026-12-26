@@ -1,11 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 <url>
 <loc>https://quranhub.online</loc>
 <lastmod>2026-12-26T00:00:00.000Z</lastmod>
 </url>
 <url>
 <loc>https://quranhub.online/courses/online-quran-classes-for-kids</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://quranhub.online/courses/online-quran-classes-for-kids" />
+<xhtml:link rel="alternate" hreflang="en-US" href="https://quranhub.online/guides/online-quran-classes-for-kids-in-usa" />
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://quranhub.online/guides/online-quran-classes-for-kids-in-uk" />
+<xhtml:link rel="alternate" hreflang="en-CA" href="https://quranhub.online/guides/online-quran-classes-for-kids-in-canada" />
+<xhtml:link rel="alternate" hreflang="en-AU" href="https://quranhub.online/guides/online-quran-classes-for-kids-in-australia" />
+<xhtml:link rel="alternate" hreflang="en-DE" href="https://quranhub.online/guides/online-quran-classes-for-kids-in-germany" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://quranhub.online/guides/online-quran-classes-for-kids-in-france" />
+<xhtml:link rel="alternate" hreflang="en-IT" href="https://quranhub.online/guides/online-quran-classes-for-kids-in-italy" />
+<xhtml:link rel="alternate" hreflang="en-CH" href="https://quranhub.online/guides/online-quran-classes-for-kids-in-switzerland" />
+<xhtml:link rel="alternate" hreflang="en-BE" href="https://quranhub.online/guides/online-quran-classes-for-kids-in-belgium" />
+<xhtml:link rel="alternate" hreflang="en-NZ" href="https://quranhub.online/guides/online-quran-classes-for-kids-in-new-zealand" />
+<xhtml:link rel="alternate" hreflang="en-AE" href="https://quranhub.online/guides/online-quran-classes-for-kids-in-uae" />
+<xhtml:link rel="alternate" hreflang="en-KW" href="https://quranhub.online/guides/online-quran-classes-for-kids-in-kuwait" />
+<xhtml:link rel="alternate" hreflang="en-OM" href="https://quranhub.online/guides/online-quran-classes-for-kids-in-oman" />
+<xhtml:link rel="alternate" hreflang="en-SA" href="https://quranhub.online/guides/online-quran-classes-for-kids-in-saudi-arabia" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://quranhub.online/courses/online-quran-classes-for-kids" />
 <lastmod>2026-12-05T00:00:00.000Z</lastmod>
 </url>
 <url>
