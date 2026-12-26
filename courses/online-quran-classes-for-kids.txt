@@ -1,8 +1,8 @@
-3:I[2972,["2972","static/chunks/2972-b95e2021f6d40595.js","818","static/chunks/818-fc1f180e0ee3aff2.js","9077","static/chunks/9077-a65fb20ed8824d8b.js","8897","static/chunks/8897-18a848faa6872b1a.js","908","static/chunks/app/courses/%5Bslug%5D/page-8c65134e56d597ee.js"],""]
+3:I[2972,["2972","static/chunks/2972-b95e2021f6d40595.js","818","static/chunks/818-fc1f180e0ee3aff2.js","9077","static/chunks/9077-a65fb20ed8824d8b.js","8897","static/chunks/8897-18a848faa6872b1a.js","908","static/chunks/app/courses/%5Bslug%5D/page-869acce4e94a7f82.js"],""]
 4:"$Sreact.fragment"
-5:I[8873,["2972","static/chunks/2972-b95e2021f6d40595.js","818","static/chunks/818-fc1f180e0ee3aff2.js","9077","static/chunks/9077-a65fb20ed8824d8b.js","8897","static/chunks/8897-18a848faa6872b1a.js","908","static/chunks/app/courses/%5Bslug%5D/page-8c65134e56d597ee.js"],"default"]
-7:I[5878,["2972","static/chunks/2972-b95e2021f6d40595.js","818","static/chunks/818-fc1f180e0ee3aff2.js","9077","static/chunks/9077-a65fb20ed8824d8b.js","8897","static/chunks/8897-18a848faa6872b1a.js","908","static/chunks/app/courses/%5Bslug%5D/page-8c65134e56d597ee.js"],"Image"]
-8:I[8897,["2972","static/chunks/2972-b95e2021f6d40595.js","818","static/chunks/818-fc1f180e0ee3aff2.js","9077","static/chunks/9077-a65fb20ed8824d8b.js","8897","static/chunks/8897-18a848faa6872b1a.js","908","static/chunks/app/courses/%5Bslug%5D/page-8c65134e56d597ee.js"],"default"]
+5:I[8873,["2972","static/chunks/2972-b95e2021f6d40595.js","818","static/chunks/818-fc1f180e0ee3aff2.js","9077","static/chunks/9077-a65fb20ed8824d8b.js","8897","static/chunks/8897-18a848faa6872b1a.js","908","static/chunks/app/courses/%5Bslug%5D/page-869acce4e94a7f82.js"],"default"]
+7:I[5878,["2972","static/chunks/2972-b95e2021f6d40595.js","818","static/chunks/818-fc1f180e0ee3aff2.js","9077","static/chunks/9077-a65fb20ed8824d8b.js","8897","static/chunks/8897-18a848faa6872b1a.js","908","static/chunks/app/courses/%5Bslug%5D/page-869acce4e94a7f82.js"],"Image"]
+8:I[8897,["2972","static/chunks/2972-b95e2021f6d40595.js","818","static/chunks/818-fc1f180e0ee3aff2.js","9077","static/chunks/9077-a65fb20ed8824d8b.js","8897","static/chunks/8897-18a848faa6872b1a.js","908","static/chunks/app/courses/%5Bslug%5D/page-869acce4e94a7f82.js"],"default"]
 9:I[4707,[],""]
 b:I[6423,[],""]
 c:I[5922,["2972","static/chunks/2972-b95e2021f6d40595.js","818","static/chunks/818-fc1f180e0ee3aff2.js","3554","static/chunks/3554-9f4153a47a12abc3.js","9077","static/chunks/9077-a65fb20ed8824d8b.js","3185","static/chunks/app/layout-5aef3ca63463dbba.js"],"ThemeProvider"]
