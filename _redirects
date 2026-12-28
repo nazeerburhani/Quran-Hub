@@ -56,3 +56,20 @@ https://www.quranhub.online/* https://quranhub.online/:splat 301
 /pricing/ /fees 301
 /contact-us /contact 301
 /contact-us/ /contact 301
+
+# Third wave: top GSC earning pages still 404 live (28 Dec 2026, data
+# to 26 Dec; female guide 7 clicks, USA course 5 clicks) -> live pages.
+/guides/female-quran-teacher /courses/female-quran-teacher-online 301
+/guides/female-quran-teacher/ /courses/female-quran-teacher-online 301
+/courses/online-quran-classes-usa /usa 301
+/courses/online-quran-classes-usa/ /usa 301
+/courses/online-quran-classes-uk /uk 301
+/courses/online-quran-classes-uk/ /uk 301
+/courses/online-quran-classes-canada /canada 301
+/courses/online-quran-classes-canada/ /canada 301
+/courses/online-quran-classes-australia /australia 301
+/courses/online-quran-classes-australia/ /australia 301
+/courses/online-quran-classes-for-adults /courses/learn-quran-online-for-adults 301
+/courses/online-quran-classes-for-adults/ /courses/learn-quran-online-for-adults 301
+/guides/quran-classes-for-4-year-old /guides/online-quran-classes-for-4-year-olds 301
+/guides/quran-classes-for-4-year-old/ /guides/online-quran-classes-for-4-year-olds 301
