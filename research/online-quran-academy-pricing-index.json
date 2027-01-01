@@ -125,22 +125,22 @@
     {
       "academy_name": "Mishkah Academy",
       "website_url": "https://mishkahacademy.com",
-      "checked_date": "2026-12-28",
+      "checked_date": "2027-01-01",
       "source_urls": [
         "https://mishkahacademy.com/pricing/",
         "https://mishkahacademy.com/"
       ],
-      "entry_plan_name": "Essential ($10/hour, 4 hours/month minimum)",
-      "entry_monthly_price": 40,
+      "entry_plan_name": "30-minute card, 8 classes (list $40 struck through); tiers Essential $10/hr from $40, Standard $12/hr, Premium $15/hr — tier for card not stated",
+      "entry_monthly_price": 35,
       "currency": "USD",
       "classes_per_month": 8,
       "lesson_minutes": 30,
-      "price_per_class": 5.0,
-      "price_per_30_minute_class": 5.0,
+      "price_per_class": 4.38,
+      "price_per_30_minute_class": 4.38,
       "trial_free_classes": 1,
       "trial_card_required": "no",
       "sibling_discount_percent": "family discount 5% Standard / 10% Premium from 10 pooled hours/month; none on Essential",
-      "two_child_entry_total": 80,
+      "two_child_entry_total": 70,
       "registration_fee": "not_published",
       "refund_terms_summary": "Full refund within first 30 days; unused paid classes refunded after (as published)",
       "makeup_terms_summary": "Free rescheduling allowances by tier, 4h notice (as published)",
@@ -148,8 +148,8 @@
       "female_teacher_on_request": "yes",
       "camera_off_allowed": "not_published",
       "flexible_pricing": "not_published",
-      "contradictions": "Third-party pages report an 8-class card at $35 (list $40 struck through) that did not render in the academy's own pricing text checked 28 Dec 2026; trial count also varies across own pages.",
-      "notes": "Two-child total: 2 x 8 x 30-min = 8 pooled hours, below the 10-hour family-discount threshold, so no discount applies at that level.",
+      "contradictions": "8-class $35 card confirmed visually on own pricing page 1 Jan 2027 (list $40 struck through; 20-class card $85); which tier the card buys is not stated beside it. Reports: course pages every two weeks vs pricing 6mo/3mo/monthly vs terms under-16 every 3 months; recordings Premium-only on pricing vs every class recorded on course pages; trial count varies across own pages.",
+      "notes": "Two-child total: 2 x $35 cards = $70; 8 pooled hours, below the 10-hour family-discount threshold, so no discount applies at that level. Entry price level with QuranHub $35/8; QuranHub Intensive $69/20 vs Mishkah $85/20 card.",
       "alternatives_url": "/guides/mishkah-academy-alternatives"
     },
     {
@@ -361,7 +361,7 @@
     {
       "academy_name": "Studio Arabiya",
       "website_url": "https://studioarabiya.com",
-      "checked_date": "2026-12-28",
+      "checked_date": "2027-01-01",
       "source_urls": [
         "https://studioarabiya.com/"
       ],
@@ -383,8 +383,8 @@
       "female_teacher_on_request": "not_published",
       "camera_off_allowed": "not_published",
       "flexible_pricing": "not_published",
-      "contradictions": "Homepage shows both '50,000+ students' and '75,000 parents, students & schools'; classes per month and lesson length at the $55 starting price are not stated on the homepage (checked 28 Dec 2026).",
-      "notes": "Per-class price not computed: class count not published on the homepage.",
+      "contradictions": "Homepage shows both '50,000+ students' and '75,000 parents, students & schools'; classes per month and lesson length at the $55 starting price are not stated on the homepage (rechecked 1 Jan 2027 via latest crawl; direct open robot-challenged). BACKTOSCHOOL 20% still advertised into January 2027.",
+      "notes": "Per-class price not computed: class count not published on the homepage. $55 starting price unchanged at 1 Jan 2027 recheck.",
       "alternatives_url": "/guides/studio-arabiya-alternatives"
     }
   ]
